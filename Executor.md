@@ -60,3 +60,12 @@ This module receives the set of tests to execute and then launches their corresp
 
 ### ResumeExecution
 
+* **Inputs:**
+   1. Reference to the TBTestSuite which execution wants to be paused.
+   2. Optional Background flag that will instruct the execution to make a non-thread blocking call to start resuming the execution of all the tests that are were executing.
+
+* **Outputs:**
+   1. None
+
+* **Exceptions:**
+   1. If a null or not executing TBTestSuite is provided then an Invalid Argument Exception will be thrown.
