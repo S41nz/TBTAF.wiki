@@ -18,5 +18,5 @@ The modules involved on TBTAF are the following ones:
 * Databridge
 * [Executor](https://github.com/S41nz/TBTAF/wiki/Executor)
 * Orchestrator
-* Publisher
+* [Publisher](https://github.com/S41nz/TBTAF/wiki/Publisher)
 
