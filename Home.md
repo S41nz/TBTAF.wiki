@@ -8,5 +8,15 @@ TBTAF stands for Tag Based Test Automation Framework. Which primary objective is
 * Enabling of smart regression testing. No more brute force approach.
 * Unify both production and test code under the same specification in a non-intrusive way for the functionality.
 
+# Architecture
 
+The modules involved on TBTAF are the following ones:
+
+* Interpreter
+* Discoverer
+* Listener
+* Databridge
+* Executor
+* Orchestrator
+* Publisher
 
