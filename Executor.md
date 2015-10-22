@@ -12,6 +12,7 @@ This module receives the set of tests to execute and then launches their corresp
    1. Reference of the TBTestSuite representing the set of tests that will be executed.
    2. Optional collection of URLs corresponding to the nodes on which the test execution will be distributed.
    3. Optional collection of flags that can customize the execution of such TBTestSuite.
+   4. Optional collection of ExecutorListener implementations that would want to listen and react to specific events during the execution of that specific TBTestSuite
 
 * **Outputs:**
    1. TBTAFResult object reporting the result of the execution.
@@ -30,7 +31,32 @@ This module receives the set of tests to execute and then launches their corresp
    1. Execution status object that indicates state of the execution and current progress made at the moment of call.
 
 * **Exceptions:**
-   1. If the provided TBTestSuite reference is null then an Invalid Argument Exception will be thrown.
-  
+   1. If the provided TBTestSuite reference is null or not present on the execution queue then an Invalid Argument Exception will be thrown.
 
+### AbortExecution
+
+* **Inputs:**
+   1. Reference to the TBTestSuite which execution wants to be aborted.
+   2. Optional Background flag that will instruct the execution to make a non-thread blocking call to start aborting all the tests that are currently being executed.
+
+* **Outputs:**
+   1. TBTAFResult object containing the current result of the TBTestSuite until the point of execution abort.
+
+* **Exceptions:**
+   1. If a null or not executing TBTestSuite is provided then an Invalid Argument Exception will be thrown.
+
+### PauseExecution
+
+* **Inputs:**
+   1. Reference to the TBTestSuite which execution wants to be paused.
+   2. Optional Background flag that will instruct the execution to make a non-thread blocking call to start pausing all the tests that are currently being executed.
+
+* **Outputs:**
+   1. TBTAFResult object containing the current result of the TBTestSuite until the point of execution pause.
+
+* **Exceptions:**
+   1. If a null or not executing TBTestSuite is provided then an Invalid Argument Exception will be thrown.
+
+
+### ResumeExecution
 
