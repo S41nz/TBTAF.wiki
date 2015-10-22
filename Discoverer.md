@@ -26,12 +26,12 @@ The Discoverer is the module in charge of parsing the TBTAF metadata embedded on
 
 At the top of the file, within a mutli-line comment region, this must be inserted
 
-`<TBTAF>
-<TestID>XXXX</TestID> \n
-<Tags>Tag1,Tag2,etc</Tags>
-<Priority>[1-5]</Priority> (Optional)
-<Description>Description of my test</Description>   (Optional)
-</TBTAF>`
+`<TBTAF>`
+`<TestID>XXXX</TestID>`
+`<Tags>Tag1,Tag2,etc</Tags>`
+`<Priority>[1-5]</Priority> (Optional)`
+`<Description>Description of my test</Description>(Optional)`
+`</TBTAF>`
 
 ### Production code
 
