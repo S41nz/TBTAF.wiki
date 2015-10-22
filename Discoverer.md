@@ -6,7 +6,7 @@ The Discoverer is the module in charge of parsing the TBTAF metadata embedded on
 
 ## API Specification
 
-### LoadMetadata
+### LoadTestMetadata
 
 * **Inputs:**
 
@@ -19,6 +19,20 @@ The Discoverer is the module in charge of parsing the TBTAF metadata embedded on
 * **Exceptions:**
 
    1. If the provided location is either null or inaccessible then an Invalid Argument Exception will be thrown.
+
+### LoadCodeMetadata
+
+* **Inputs:**
+
+   1. Collection of strings describing the location of specific production source code files.
+
+* **Outputs:**
+
+   1. A collection of TBCodeMetadata instances describing the metadata being discovered on the source code of each test within the provided locations.
+
+* **Exceptions:**
+
+   1. If the provided locations are either null or non-existent then an Invalid Argument Exception will be thrown.
 
 ## TB Metadata Syntax
 
