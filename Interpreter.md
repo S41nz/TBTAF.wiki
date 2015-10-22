@@ -14,7 +14,7 @@ This method receives the path to a given TBTAFScript that requires to be parsed 
 * **Outputs:** Result Object indicating the results of the parsing process, either reporting success, warnings and/or errors which if found, also include their corresponding locations within the script content.
 * **Exceptions:** If null or invalid locations are provided then throw an invalid argument exception.
 
-### SetOrchestratorReferece(Orchestrator reference)
+### SetOrchestratorReference(Orchestrator reference)
 
 This method will be required in order to set the reference of the Orchestrator to a given Interpreter instance. This will be required in order to have the API at hand which the real commands translated from the script will be based on.
 
