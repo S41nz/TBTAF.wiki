@@ -6,7 +6,7 @@ Parse and translate the TBTAF scripts into actual commands to either enable a TB
 
 ## API Specification
 
-### ParseScript(String ScriptPath)
+### ParseScript(String scriptPath)
 
 This method receives the path to a given TBTAFScript that requires to be parsed in order to be translated into direct TBTAF API commands from the TBTAF Orchestrator.
 
