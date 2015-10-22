@@ -10,7 +10,7 @@ Is in charge on generating all the test execution related documentation collater
 
 ### PublishTestPlan
 
-* **Inputs: **
+* **Inputs:**
    1. Reference to a given TBTestSuite instance from which the test plan will be generated.
    2. String specifying the location where the test plan wants to be placed.
    3. Enumeration flag specifying the output format of the created test plan.
@@ -26,7 +26,7 @@ Is in charge on generating all the test execution related documentation collater
 
 ### PublishResultReport
 
-* **Inputs: **
+* **Inputs:**
    1. Reference to a given TBTestSuite instance from which the result report will be generated.
    2. String specifying the location where the result report wants to be placed.
    3. Enumeration flag specifying the output format of the created result report.
