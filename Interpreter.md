@@ -27,3 +27,16 @@ This method will be required in order to set the reference of the Orchestrator t
    None
 * **Exceptions:** 
    1. If null reference is provided then throw an Invalid Argument Exception.
+
+## Script syntax example
+
+`myTestBed = create test_bed(<Collection of URLs to the execution nodes>)
+
+myTestSuite = create test_suite(<Location of test cases>[,<Collection of tags to test> ])
+
+publish test_plan(<Reference to the test suite object>[,<Location of the test plan>])
+
+myResult = execute (<Reference to the created Test Suite>,<Reference to the created Test Bed>)
+
+publish test_results(<Reference to the test result object>[,<Location of the test report>])
+`
