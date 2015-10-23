@@ -15,7 +15,7 @@ The modules involved on TBTAF are the following ones:
 * [Interpreter](https://github.com/S41nz/TBTAF/wiki/Interpreter)
 * [Discoverer](https://github.com/S41nz/TBTAF/wiki/Discoverer)
 * Listener
-* Databridge
+* [Databridge](https://github.com/S41nz/TBTAF/wiki/Databridge)
 * [Executor](https://github.com/S41nz/TBTAF/wiki/Executor)
 * Orchestrator
 * [Publisher](https://github.com/S41nz/TBTAF/wiki/Publisher)
