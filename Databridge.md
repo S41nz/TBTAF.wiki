@@ -76,8 +76,6 @@ The Databridge is the interface with the main datasource(s) where all the data f
 
    2. If the provided Project key does not exist on the currently connected datasource, then a Not Existing Project Exception will be thrown.
 
-----------------------------------------------
-
 ### AddTestReport
 
 * **Inputs:**
@@ -133,3 +131,51 @@ The Databridge is the interface with the main datasource(s) where all the data f
    2. If the provided Project key does not exist on the currently connected datasource, then a Not Existing Project Exception will be thrown.
 
    3. If the provided test result key does not exist on the currently connected datasource, then a Not Existing TestResult Exception will be thrown.
+
+### GetAllProjects
+
+* **Inputs:**
+
+   1. None
+
+* **Outputs:**
+
+   1. Collection of the ID,Name pairs of all the Projects stored on the current database.
+
+* **Exceptions:**
+
+   1. None
+
+### Connect
+
+* **Inputs:**
+
+   1. Enumeration containing the type of connection that will be performed (File, MySQL, Oracle, etc.).
+ 
+   2. Collection of strings specifying the different connection parameters in order to perform the datasource connection.
+
+* **Outputs:**
+
+   1. None
+
+* **Exceptions:**
+
+   1. If the provided connection type enumeration is not supported then a Non Supported Connection Exception will be thrown.
+
+   2. If the provided connection parameters are null or empty then and Invalid Argument Exception will be thrown.
+
+   3. If an unexpected error happened during the connection then a Connection Exception will be thrown.
+
+### Disconnect
+
+* **Inputs:**
+
+   1. None
+
+* **Outputs:**
+
+   1. None
+
+* **Exceptions:**
+
+   1. If an unexpected error happened during the connection then a Connection Exception will be thrown.
