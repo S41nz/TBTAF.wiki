@@ -30,12 +30,12 @@ This method will be required in order to set the reference of the Orchestrator t
 
 ## Script syntax example
 
-myTestBed = create test_bed(<Collection of URLs to the execution nodes>)
+myTestBed = create test_bed(Collection of URLs to the execution nodes)
 
-myTestSuite = create test_suite(<Location of test cases>[,<Collection of tags to test> ])
+myTestSuite = create test_suite(Location of test cases[,Collection of tags to test])
 
-publish test_plan(<Reference to the test suite object>[,<Location of the test plan>])
+publish test_plan(Reference to the test suite object[,Location of the test plan])
 
-myResult = execute (<Reference to the created Test Suite>,<Reference to the created Test Bed>)
+myResult = execute (Reference to the created Test Suite,Reference to the created Test Bed)
 
-publish test_results(<Reference to the test result object>[,<Location of the test report>])
+publish test_results(Reference to the test result object[,Location of the test report])
