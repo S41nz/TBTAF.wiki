@@ -77,6 +77,9 @@ The TBTAF Orchestrator is the brain module of the environment, coordinates the e
 
 ### PublishTestPlan
 
+* **Inputs:**
+
+   1. 
 ### PublishTestResults
 
 ### ExecuteTestSuite
