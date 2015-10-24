@@ -77,10 +77,11 @@ The TBTAF Orchestrator is the brain module of the environment, coordinates the e
 
 ### PublishTestPlan
 
-* **Inputs:**
+ This is just exposing the API with the same name from the [TBTAF Publisher](https://github.com/S41nz/TBTAF/wiki/Publisher)
 
-   1. 
 ### PublishTestResults
+
+ This is just exposing the API with the same name from the [TBTAF Publisher](https://github.com/S41nz/TBTAF/wiki/Publisher)
 
 ### ExecuteTestSuite
 
