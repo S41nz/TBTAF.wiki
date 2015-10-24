@@ -95,6 +95,10 @@ This is just exposing the ExecuteTest API from the [TBTAF Executor](https://gith
    2. Optional List of tags in order to filter the query being made.
    3. If the list of tags is provided, then an additional enumeration can be passed in order to specify if the tags will be used to filter IN or OUT the results found.
 
+* **Outputs:**
+
+   1. Dictionary structure with the tuples of the form < Tag,List of tests files that contain that tag >.
+
 * **Exceptions:**
 
    1. If the parameters being passed are null or contain null then an Invalid Argument Exception will be thrown.
@@ -102,3 +106,16 @@ This is just exposing the ExecuteTest API from the [TBTAF Executor](https://gith
    3. If the provided filtering enumeration is provided, then a Not Supported Filter Exception will be thrown.
 
 ### GetTags
+
+* **Inputs:**
+
+   1. String describing the project from which the query is being made.
+
+* **Outputs:**
+
+   1. List of strings describing the tags that are contain within all the test code files of the given project.
+
+* **Exceptions:**
+
+   1. If null string is provided as Project ID then an Invalid Argument Exception will be thrown.
+   2. If the provided Project key does not exist on the currently connected datasource, then a Not Existing Project Exception will be thrown.
