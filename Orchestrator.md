@@ -46,7 +46,34 @@ The TBTAF Orchestrator is the brain module of the environment, coordinates the e
 
 ### CreateTestBed
 
+* **Inputs:**
+
+   1. Optional list of URLs containing the nodes were the test execution can be performed for a given suite. If the list is omitted, then the execution is assumed to be performed @ localhost.
+
+* **Outputs:**
+
+   1. Reference to the created TBTestBed instance.
+
+* **Exceptions:**
+
+   1. If the list is provided and its null or contains null or malformed URLs then an Invalid Argument Exception will be thrown.
+
 ### CreateTestSuite
+
+* **Inputs:**
+
+   1. String containing the filepath where the test cases are located.
+   2. Optional string containing the filepath where the production source code is located. This would be useful for TBSmartTestSuite creation.
+   3. Optional String containing the list of tags which are desired to be executed among the existing test code within the specified location.
+
+* **Outputs:**
+
+   1. Reference to the created TBTestSuite or TBSmartTestSuite.
+
+* **Exceptions:**
+
+   1. If any of the provided lists or paths is null, contains null or non-existing locations, then an Invalid Argument Exception will be thrown.
+    
 
 ### PublishTestPlan
 
