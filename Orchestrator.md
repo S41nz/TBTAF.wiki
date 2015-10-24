@@ -22,6 +22,14 @@ The TBTAF Orchestrator is the brain module of the environment, coordinates the e
 
 ### CreateNewProject
 
+* **Inputs:**
+
+   1. Reference to created TBTestSuite instance.
+   2. Reference to the created TBTestBed instance
+
+* **Outputs:**
+
+   
 ### ParseScript
 
 ### CreateTestBed
