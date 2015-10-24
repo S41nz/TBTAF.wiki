@@ -10,6 +10,12 @@ TBTAF stands for Tag Based Test Automation Framework. Which primary objective is
 
 # Architecture
 
+## Overview
+
+![Architecture Overview](https://docs.google.com/drawings/d/1kPWKdWDap36aE8ZYt1vu8GIYSwFfb-bU7EQO07yMbcQ/pub?w=960&h=720)
+
+## Modules Specification
+
 The modules involved on TBTAF are the following ones:
 
 * [Interpreter](https://github.com/S41nz/TBTAF/wiki/Interpreter)
