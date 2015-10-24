@@ -85,6 +85,8 @@ The TBTAF Orchestrator is the brain module of the environment, coordinates the e
 
 ### ExecuteTestSuite
 
+This is just exposing the ExecuteTest API from the [TBTAF Executor](https://github.com/S41nz/TBTAF/wiki/Executor)
+
 ### GetTests
 
 ### GetTags
