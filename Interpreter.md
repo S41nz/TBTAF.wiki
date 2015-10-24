@@ -34,8 +34,16 @@ myTestBed = create test_bed(Collection of URLs to the execution nodes)
 
 myTestSuite = create test_suite(Location of test cases[,Collection of tags to test])
 
+create_new_project( myTestSuite, myTestBed, "Hello World Project")
+ 
 publish test_plan(Reference to the test suite object[,Location of the test plan])
 
 myResult = execute (Reference to the created Test Suite,Reference to the created Test Bed)
 
 publish test_results(Reference to the test result object[,Location of the test report])
+
+//This is a comment line
+
+get tests("Hello World Project", [ "Tag1", "Tag2"])
+
+get tags("Hello World Project")
