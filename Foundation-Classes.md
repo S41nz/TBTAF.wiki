@@ -55,8 +55,50 @@ Similar to the test suite but the difference is that this will act as a pool on 
 
 ## TBTAFEvent
 
+### Overview
+
+Basic element of the trace of any given test.
+
+### Methods Specification
+
+* getTimestamp():Timestamp
+* getEventType():EventType (INFO,WARNING,FATAL)
+* getEventSource(): String
+* getEventMessage(): String
+
 ## TBTAFResult
+
+### Overview
+
+Entity that contains the result of either an individual test or a test suite for a given execution
+
+### Methods Specification
+
+* getVerdict(): VerdictType (PASS,FAIL,INCONCLUSIVE)
+* getStartTimestamp(): Timestamp
+* getEndTimestamp(): Timestamp
+* getResultSource(): String
 
 ## TBTAFTrace
 
+### Overview
+
+Entity which is a collection of TBTAFEvent entities that are arranged in ascending time order.
+
+### Methods Specification
+
+* getErrors(): TBTAFEvent[]
+* getWarnings(): TBTAFEvent[]
+* getInfo(): TBTAFEvent[]
+* getTraceData(): TBTAFEvent[]
+* getTraceSource(): String
+
 ## TBMetaData
+
+### Overview
+
+Entity that encapsulates the discovered TBTAF metadata specification on a given source code file. Such source code can be either production or test code.
+
+### Methods Specification
+
+* getMetaDataType(): TBMetaDataType (TEST,PRODUCT)
