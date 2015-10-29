@@ -36,7 +36,9 @@ Classic concept of test suite. Basically a rigid collection of tests that are ma
 ### Methods
 
 * getSuiteResult()
-* 
+* addTestCase(TBTestCase)
+* getTestCases():TBTestCase[]
+* getSuiteTrace():TBTAFTrace[]
 
 ## TBSmartTestSuite
 
