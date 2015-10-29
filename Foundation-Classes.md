@@ -19,13 +19,24 @@ Interface which every test case should implement in order to be executed by TBTA
 
 * setup()
 * execute()
-* verdict() [Optional]
+* verdict()
 * cleanup()
-* getResult()
-* getTestLog()
+* getResult():TBTAFResult
+* getTestLog():TBTAFTrace
+* getMetadata():TBMetaData
+* setMetadata(TBMetaData)
 * Timeout attribute
 
 ## TBTestSuite
+
+### Overview
+
+Classic concept of test suite. Basically a rigid collection of tests that are manually grouped under a given criteria and will get executed once that the test suite gets submitted to the Executor module
+
+### Methods
+
+* getSuiteResult()
+* 
 
 ## TBSmartTestSuite
 
