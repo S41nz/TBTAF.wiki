@@ -102,3 +102,11 @@ Entity that encapsulates the discovered TBTAF metadata specification on a given 
 ### Methods Specification
 
 * getMetaDataType(): TBMetaDataType (TEST,PRODUCT)
+* setAssetID(String)
+* getAssetID(): String
+* setTags(String [])
+* getTags(): String[]
+* setPriority(int)
+* getPriority(): int
+* setAssetDescription(String)
+* getAssetDescription(): String
