@@ -15,7 +15,7 @@ This section provides a description of the foundation classes used across the di
 
 Interface which every test case should implement in order to be executed by TBTAF.
 
-### Methods
+### Methods Specification
 
 * setup()
 * execute()
@@ -33,7 +33,7 @@ Interface which every test case should implement in order to be executed by TBTA
 
 Classic concept of test suite. Basically a rigid collection of tests that are manually grouped under a given criteria and will get executed once that the test suite gets submitted to the Executor module
 
-### Methods
+### Methods Specification
 
 * getSuiteResult()
 * addTestCase(TBTestCase)
@@ -41,6 +41,17 @@ Classic concept of test suite. Basically a rigid collection of tests that are ma
 * getSuiteTrace():TBTAFTrace[]
 
 ## TBSmartTestSuite
+
+### Overview
+
+Similar to the test suite but the difference is that this will act as a pool on which only the tests with specific tags or the absence of specific tags will get executed. This suites will be usually mapped to test code locations or repos.
+
+### Methods Specification
+
+* getSuiteResult()
+* addTestCase(TBTestCase)
+* getTestCases(Tags []):TBTestCase[]
+* getSuiteTrace():TBTAFTrace[]
 
 ## TBTAFEvent
 
