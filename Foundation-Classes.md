@@ -92,6 +92,7 @@ Entity which is a collection of TBTAFEvent entities that are arranged in ascendi
 * getInfo(): TBTAFEvent[]
 * getTraceData(): TBTAFEvent[]
 * getTraceSource(): String
+* addEvent(TBTAFEvent)
 
 ## TBMetaData
 
