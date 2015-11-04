@@ -76,7 +76,9 @@ Entity that contains the result of either an individual test or a test suite for
 
 * getVerdict(): VerdictType (PASS,FAIL,INCONCLUSIVE)
 * getStartTimestamp(): Timestamp
+* setStartTimestamp(Timestamp)
 * getEndTimestamp(): Timestamp
+* setEndTimestamp(Timestamp)
 * getResultSource(): String
 
 ## TBTAFTrace
