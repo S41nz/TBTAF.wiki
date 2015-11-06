@@ -2,7 +2,7 @@
 
 ## Overview
 
-The Discoverer is the module in charge of parsing the TBTAF metadata embedded on source code (either test and production) and communicate the discovered data to the TBTAF Orchestrator.
+The Discoverer is the module in charge of parsing the TBTAF metadata embedded on source code (both test and production) and communicate the discovered data to the TBTAF Orchestrator.
 
 ## API Specification
 
@@ -14,7 +14,7 @@ The Discoverer is the module in charge of parsing the TBTAF metadata embedded on
 
 * **Outputs:**
 
-   1. A collection of TBTestMetadata instances describing the metadata being discovered on the source code of each test within the provided location.
+   1. A collection of `TBMetadata` instances describing the metadata being discovered on the source code of each test within the provided location.
 
 * **Exceptions:**
 
@@ -28,7 +28,7 @@ The Discoverer is the module in charge of parsing the TBTAF metadata embedded on
 
 * **Outputs:**
 
-   1. A collection of TBCodeMetadata instances describing the metadata being discovered on the source code of each test within the provided locations.
+   1. A collection of `TBMetadata` instances describing the metadata being discovered on the source code of each test within the provided locations.
 
 * **Exceptions:**
 
@@ -40,17 +40,17 @@ The Discoverer is the module in charge of parsing the TBTAF metadata embedded on
 
 At the top of the file, within a mutli-line comment region, this must be inserted
 
-`<TBTAF>
-<TestID>XXXX</TestID>
-<Tags>Tag1,Tag2,etc</Tags>
-<Priority>[1-5]</Priority> (Optional)
-<Description>Description of my test</Description>(Optional)
-</TBTAF>`
+    <TBTAF>
+    <TestID>XXXX</TestID>
+    <Tags>Tag1,Tag2,etc</Tags>
+    <Priority>[1-5]</Priority> (Optional)
+    <Description>Description of my test</Description> (Optional)
+    </TBTAF>
 
 ### Production code
 
 At the top of the file, within a mutli-line comment region, this must be inserted
 
-`<TBTAF>
-<Tags>Tag1,Tag2,etc</Tags>
-</TBTAF>`
+    <TBTAF>
+    <Tags>Tag1,Tag2,etc</Tags>
+    </TBTAF>`
