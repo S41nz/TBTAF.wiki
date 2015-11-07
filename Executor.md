@@ -20,7 +20,7 @@ This module receives the set of tests to execute and then launches their corresp
 * **Exceptions:**
    1. In case of receiving null on any of their inputs, then an Invalid Argument Exception will be thrown.
    2. In case that the list contains a non-existing node then an Invalid Node Exception will be thrown.
-   3. In case that the option list contains non-supported options then an Invalid Option Exception will be thrown.
+   3. In case that the flag list contains non-supported flags then an Invalid Flag Exception will be thrown.
 
 ### GetStatus
 
