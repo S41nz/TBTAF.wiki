@@ -45,7 +45,7 @@ Classic concept of test suite. Basically a rigid collection of tests that are ma
 
 ### Overview
 
-Similar to the test suite but the difference is that this will act as a pool on which only the tests with specific tags or the absence of specific tags will get executed. This suites will be usually mapped to test code locations or repos.
+Subclass similar to the test suite but the difference is that this will act as a pool on which only the tests with specific tags or the absence of specific tags will get executed. This suites will be usually mapped to test code locations or repos.
 
 ### Methods Specification
 
