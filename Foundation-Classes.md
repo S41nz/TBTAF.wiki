@@ -49,7 +49,7 @@ Subclass similar to the test suite but the difference is that this will act as a
 
 ### Methods Specification
 
-* getSuiteResult()
+* getSuiteResult(Tags [])
 * addTestCase(TBTestCase)
 * getTestCases(Tags []):TBTestCase[]
 * getSuiteTrace():TBTAFTrace[]
