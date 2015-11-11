@@ -6,7 +6,7 @@ The Discoverer is the module in charge of parsing the TBTAF metadata embedded on
 
 ## API Specification
 
-### LoadTestMetadata
+### LoadTests
 
 * **Inputs:**
 
@@ -14,7 +14,7 @@ The Discoverer is the module in charge of parsing the TBTAF metadata embedded on
 
 * **Outputs:**
 
-   1. A collection of `TBMetadata` instances describing the metadata being discovered on the source code of each test within the provided location.
+   1. A collection of `TBTestCase` instances with their corresponding `TBMetatadata` instances of describing the metadata being discovered on the source code of each test within the provided location.
 
 * **Exceptions:**
 
