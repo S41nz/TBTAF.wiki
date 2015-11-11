@@ -49,9 +49,9 @@ Subclass similar to the test suite but the difference is that this will act as a
 
 ### Methods Specification
 
-* getSuiteResult(Tags [])
+* getSuiteResult(Tags [],FilterOption)
 * addTestCase(TBTestCase)
-* getTestCases(Tags []):TBTestCase[]
+* getTestCases(Tags [],FilterOption):TBTestCase[]
 * getSuiteTrace():TBTAFTrace[]
 
 ## TBTAFEvent
