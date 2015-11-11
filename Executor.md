@@ -10,7 +10,7 @@ This module receives the set of tests to execute and then launches their corresp
 
 * **Inputs:**
    1. Reference of the TBTestSuite representing the set of tests that will be executed.
-   2. Optional collection of URLs corresponding to the nodes on which the test execution will be distributed.
+   2. Reference to the corresponding TBTestBed instance the test execution will be distributed.
    3. Optional collection of flags that can customize the execution of such TBTestSuite.
    4. Optional collection of ExecutorListener implementations that would want to listen and react to specific events during the execution of that specific TBTestSuite
 
