@@ -54,6 +54,32 @@ Subclass similar to the test suite but the difference is that this will act as a
 * getTestCases(Tags [],FilterOption):TBTestCase[]
 * getSuiteTrace():TBTAFTrace[]
 
+## TBTestNode
+
+### Overview
+
+Class that contains the information of a given node that could serve to execute a given set of TBTestCases
+
+### Methods Specification
+
+* getNodeURL()
+* getNodeStatus():NodeStatusType
+* setNodeStatus(NodeStatusType)
+
+## TBTestBed
+
+### Overview
+
+Class that encapsulates the information required to create and manage the infrastructure required for test content execution
+
+### Methods Specification
+
+* addExecutionNode(Node URL)
+* removeExecutionNode(Node URL)
+* getTestBedNodes() TBTestNode[]
+* getTestBedNode(Node URL) TBTestNode
+
+
 ## TBTAFEvent
 
 ### Overview
