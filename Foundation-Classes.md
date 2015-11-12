@@ -63,7 +63,7 @@ Class that contains the information of a given node that could serve to execute 
 ### Methods Specification
 
 * getNodeURL()
-* getNodeStatus():NodeStatusType
+* getNodeStatus():NodeStatusType(NOT_INITIALIZED,ONLINE,OFFLINE,BUSY)
 * setNodeStatus(NodeStatusType)
 
 ## TBTestBed
