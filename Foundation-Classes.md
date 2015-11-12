@@ -76,8 +76,8 @@ Class that encapsulates the information required to create and manage the infras
 
 * addExecutionNode(Node URL)
 * removeExecutionNode(Node URL)
-* getTestBedNodes() TBTestNode[]
-* getTestBedNode(Node URL) TBTestNode
+* getTestBedNodes():TBTestNode[]
+* getTestBedNode(Node URL):TBTestNode
 
 
 ## TBTAFEvent
