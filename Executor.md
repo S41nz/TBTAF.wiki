@@ -28,7 +28,7 @@ This module receives the set of tests to execute and then launches their corresp
    1. Reference to the TBTestSuite being executed.
 
 * **Outputs:**
-   1. Execution status object that indicates state of the execution and current progress made at the moment of call.
+   1. List of execution status objects that indicate the state of the execution and current progress made at the moment of call of all the existing jobs that are assigned to the submitted TBTestSuite reference.
 
 * **Exceptions:**
    1. If the provided TBTestSuite reference is null or not present on the execution queue then an Invalid Argument Exception will be thrown.
