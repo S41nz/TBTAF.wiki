@@ -101,7 +101,7 @@ This is just exposing the ExecuteTest API from the [TBTAF Executor](https://gith
 
 * **Exceptions:**
 
-   1. If the parameters being passed are null or contain null then an Invalid Argument Exception will be thrown.
+   1. If the parameters being passed are null (for the case of the first parameter) or contain null (for the case of the optional tags collection) then an Invalid Argument Exception will be thrown.
    2. If the provided Project key does not exist on the currently connected datasource, then a Not Existing Project Exception will be thrown.
    3. If the provided filtering enumeration is provided, then a Not Supported Filter Exception will be thrown.
 
