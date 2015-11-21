@@ -24,7 +24,7 @@ The Discoverer is the module in charge of parsing the TBTAF metadata embedded on
 
 * **Inputs:**
 
-   1. Collection of strings describing the location of specific production source code files.
+   1. String specifying the directory where specific production source code files are contained or the complete filepath to a single file.
 
 * **Outputs:**
 
