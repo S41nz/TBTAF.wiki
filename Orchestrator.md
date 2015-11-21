@@ -63,8 +63,7 @@ The TBTAF Orchestrator is the brain module of the environment, coordinates the e
 * **Inputs:**
 
    1. String containing the filepath where the test cases are located.
-   2. Optional string containing the filepath where the production source code is located. This would be useful for TBSmartTestSuite creation.
-   3. Optional String containing the list of tags which are desired to be executed among the existing test code within the specified location.
+   2. Optional String containing the list of tags which are desired to be executed among the existing test code within the specified location.
 
 * **Outputs:**
 
