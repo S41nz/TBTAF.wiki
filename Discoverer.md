@@ -18,7 +18,7 @@ The Discoverer is the module in charge of parsing the TBTAF metadata embedded on
 
 * **Exceptions:**
 
-   1. If the provided location is either null or inaccessible then an DataValue Exception will be thrown.
+   1. If the provided location is either null or inaccessible then a DataValue Exception will be thrown.
 
 ### LoadCodeMetadata
 
@@ -32,7 +32,7 @@ The Discoverer is the module in charge of parsing the TBTAF metadata embedded on
 
 * **Exceptions:**
 
-   1. If the provided locations are either null or non-existent then an DataValue Exception will be thrown.
+   1. If the provided locations are either null or non-existent then a DataValue Exception will be thrown.
 
 ## TB Metadata Syntax
 
