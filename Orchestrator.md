@@ -78,7 +78,7 @@ The TBTAF Orchestrator is the brain module of the environment, coordinates the e
 
  This is just exposing the API with the same name from the [TBTAF Publisher](https://github.com/S41nz/TBTAF/wiki/Publisher)
 
-### PublishTestResults
+### PublishResultReport
 
  This is just exposing the API with the same name from the [TBTAF Publisher](https://github.com/S41nz/TBTAF/wiki/Publisher)
 
