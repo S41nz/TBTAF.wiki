@@ -83,7 +83,7 @@ This class is used as a wrapper to contain the different result values that coul
 
 * **Inputs:** None.
 * **Output:**
-   1. TBTAFExecutionStatusType enum which values could be: NON_STARTED, EXECUTING, PAUSED, ABORTED, COMPLETED.
+   1. TBTAFExecutionStatusType enum which values could be: NON_STARTED, EXECUTING, PAUSED, ABORTED, COMPLETED, PAUSING, ABORTING.
 
 ### getSuiteResult
 
