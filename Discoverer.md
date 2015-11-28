@@ -16,7 +16,7 @@ The Discoverer is the module in charge of parsing the TBTAF metadata embedded on
 
    * A collection of `TBTestCase` instances with their corresponding `TBMetatadata` instances of describing the metadata being discovered on the source code of each test within the provided location.
       * Any file which matches the following criteria will be ignored:
-         * It contains no metadata or badly formed metadata.
+         * It contains no metadata or contains badly formed metadata.
          * It doesn't include a required field or the field is empty (i.e. `<Tags></Tags>` or `<TestID></TestID>`).
 
 * **Exceptions:**
@@ -33,7 +33,7 @@ The Discoverer is the module in charge of parsing the TBTAF metadata embedded on
 
    * A collection of `TBMetadata` instances describing the metadata being discovered on the source code of each test within the provided locations.
       * Any file which matches the following criteria will be ignored:
-         * It contains no metadata or badly formed metadata.
+         * It contains no metadata or contains badly formed metadata.
          * It doesn't include a required field or the field is empty (i.e. `<Tags></Tags>`).
 
 * **Exceptions:**
