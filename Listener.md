@@ -8,8 +8,12 @@ Service that can be listening to the changes submitted to a given source code re
 
 ### AddRepoListener
 
+To be specified.
+
 ### RemoveRepoListener
+
+To be specified.
 
 ### Initialize
 
-
+To be specified.
