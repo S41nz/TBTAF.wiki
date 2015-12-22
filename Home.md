@@ -30,3 +30,14 @@ The modules involved on TBTAF are the following ones:
 * [Orchestrator](https://github.com/S41nz/TBTAF/wiki/Orchestrator)
 * [Publisher](https://github.com/S41nz/TBTAF/wiki/Publisher)
 
+## Roadmap for 2016
+
+* TBTAF Listener implementation
+* TBTAF Databridge implementation
+* Add support for SmartTestSuite for TBTAF Publisher.
+* Add support for SmartTestSuite for TBTAF Executor.
+* Implement TBTAF Remote agent for distributed test execution.
+* Implement CLI interpreter for TBTAF execution.
+* Enhance report and test plan content formats for TBTAF Publisher.
+* Add support for other test reporting formats (PDF, XML) for the TBTAF Publisher.
+* Add support for execution flags for TBTAF Executor.
