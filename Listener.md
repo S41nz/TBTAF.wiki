@@ -18,7 +18,7 @@ Service that can be listening to the changes submitted to a given source code re
 * **Outputs**
 * **Exceptions**
 
-### Initi
+### Init
 
 * **Inputs**
 * **Outputs**
