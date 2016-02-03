@@ -16,8 +16,10 @@ Service that can be listening to the changes submitted to a given source code re
 
 * **Inputs**
    1. Reference to the RepoListener instance that was previously created and it is required to be removed from the Listener service.
+
 * **Outputs**
    1. N/A
+
 * **Exceptions**
    1. In case that a None is provided or a non-subscribed RepoListener instance is submitted then an Invalid Argument Exception will be thrown.
 
