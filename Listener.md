@@ -24,5 +24,10 @@ Service that can be listening to the changes submitted to a given source code re
 ### Init
 
 * **Inputs**
+   1. An optional string containing the file path to a Listener control file that will initialize all the parameters for the Listener service once the listener instance has been launched.
+
 * **Outputs**
+   1. N/A
+
 * **Exceptions**
+   1. In case that there is a non-existent nor readable location provided as the Listener control file. An Invalid Argument Exception will be thrown.
