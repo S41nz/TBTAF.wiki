@@ -9,8 +9,17 @@ Service that can be listening to the changes submitted to a given source code re
 ### AddRepoListener
 
 * **Inputs**
+
+  1. Reference to a previously created ListenerParameters instance which will contain the following information: ProjectID to which the listener service corresponds to, server side path to the repo, local filepath to the repo, applicable credentials for accessing the repository services and metadata and finally the repository type (E.g. GIT,SVN,etc).
+
 * **Outputs**
+
+   1. If everything goes fine during the Listener service creation, then a reference to the corresponding RepoListener instance will be returned.
+
 * **Exceptions**
+
+   1. If a None is provided as ListenerParameters reference, then an Invalid Argument Exception will be thrown.
+   2. If any of the information contained within the ListenerParameters is invalid, then a special Invalid Listener Parameter exception will be thrown with a concatenated message elaborating which specific part of the parameter information is incorrect.
 
 ### RemoveRepoListener
 
