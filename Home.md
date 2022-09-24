@@ -41,3 +41,13 @@ The modules involved on TBTAF are the following ones:
 * Enhance report and test plan content formats for TBTAF Publisher.
 * Add support for other test reporting formats (PDF and JSON) for the TBTAF Publisher.
 * Add support for execution flags for TBTAF Executor.
+
+## Roadmap for fall 2022
+
+* TBTAF Listener implementation
+* Add support for SmartTestSuite for TBTAF Publisher.
+* Add support for SmartTestSuite for TBTAF Executor.
+* Implement TBTAF Remote agent for distributed test execution.
+* Implement CLI interpreter for TBTAF execution.
+* Add support for execution flags for TBTAF Executor.
+
