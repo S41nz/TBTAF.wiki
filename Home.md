@@ -51,3 +51,8 @@ The modules involved on TBTAF are the following ones:
 * Implement CLI interpreter for TBTAF execution.
 * Add support for execution flags for TBTAF Executor.
 
+## Roadmap for 2025-26
+
+* Enhanced summary reports via GenAI (RAG enabled)
+* TBTAF executor as Model Context Protocol (MCP) server
+* Enhance the TBTAF discoverer to create human readable reports for test content inventory
